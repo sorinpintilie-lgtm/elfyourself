@@ -1,6 +1,7 @@
 {
   "name": "elf-generator",
   "version": "1.0.0",
+  "description": "AI Elf Generator for Shopify",
   "dependencies": {
     "@fal-ai/client": "^1.0.0"
   }
